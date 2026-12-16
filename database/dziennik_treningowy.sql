@@ -48,7 +48,6 @@ CREATE TABLE workout_items (
   CONSTRAINT fk_items_exercise FOREIGN KEY (exercise_id) REFERENCES exercises (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- Przykładowe kategorie i ćwiczenia na start
 INSERT INTO categories (name) VALUES ('Klatka piersiowa'), ('Nogi'), ('Plecy'), ('Cardio');
 
 INSERT INTO exercises (category_id, name) VALUES
